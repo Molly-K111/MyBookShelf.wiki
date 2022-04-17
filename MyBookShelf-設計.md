@@ -5,6 +5,7 @@
 # Google Books APIリクエスト
 ## リクエストURL
 https://www.googleapis.com/books/v1/user/【USERID】/bookshelves/【SHELFID】/volumes
+※USERID、SHELFIDを指定
 
 ## 取得内容【確認中】
 
