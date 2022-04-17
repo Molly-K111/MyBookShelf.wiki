@@ -1,6 +1,6 @@
 # 概要
-ブログ等でgoogle booksの公開本棚を表示する
-（google booksのマイライブラリから、本棚を作成 > 公開設定で「公開」に設定している本棚は、google books APIで情報の取得が可能
+ブログ等でgoogle booksの公開本棚を表示する<br>
+（google booksのマイライブラリから、本棚を作成 > 公開設定で「公開」に設定している本棚は、google books APIで情報の取得が可能)
 
 # Google Books APIリクエスト
 ## リクエストURL
